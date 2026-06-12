@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local state
+*.db
+*.db-journal
+*.bot.pid
+.bot.pid
+.higgsfield_state.json
+.higgsfield_cookies.json
+.credits.json
+.li_token_issued_at
+.buffer_token_issued_at
+.token_created_at
+.variant_history.json
+.creator_cache.json
+.competitor_seen.json
+
+# Runtime artifacts
+carousels/
+carousel_output/
+generated_bg/
+generated_bg_*/
+generated_images/
+generated_videos/
+incoming_carousels/
+bg_downloads/
+screenshots/
+ui_discovery/
+logs/
+*.log
+launchd.out.log
+launchd.err.log
+scheduler.out
+nohup.out
+
+# Backups
+*.bak
+*.backup
+*.old_*
+*.pre_*
+*.save
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Preview/scratch
+_preview_*.py
+_test_*.py
+_post_*.py
+_send_*.py
+_update_*.py
+*_slides.json
+*_compare.json
+mk_preview_*.json
